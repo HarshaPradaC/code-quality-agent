@@ -1,0 +1,10 @@
+{
+  "weights": { "error": 1.5, "warning": 1.0, "complexity": 2.0 },
+  "heuristics": {
+    "longFunctionMaxLines": 50,
+    "maxNestingDepth": 3,
+    "maxParams": 6,
+    "longLine": 120,
+    "penalizeHeuristicCount": 0.5
+  }
+}

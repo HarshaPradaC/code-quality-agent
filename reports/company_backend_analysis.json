@@ -1,0 +1,35 @@
+{
+  "file": "company_backend.py",
+  "language": "python",
+  "analysis": {
+    "lint": {
+      "errors": 2,
+      "warnings": 21,
+      "messages": [
+        "[Error] unrecognized-inline-option: Unrecognized file option 'W0611' (line 5)",
+        "[Convention] line-too-long: Line too long (109/100) (line 29)",
+        "[Convention] line-too-long: Line too long (230/100) (line 102)",
+        "[Convention] line-too-long: Line too long (104/100) (line 204)",
+        "[Convention] missing-module-docstring: Missing module docstring (line 1)"
+      ]
+    },
+    "readability": {
+      "complexity": 5.3,
+      "maintainability_index": 100.0,
+      "feedback": [
+        "Deep nesting in 'load_user'; simplify control flow.",
+        "Missing docstring in function 'sanitize_email'.",
+        "Missing docstring in function 'risky_eval'.",
+        "Deep nesting in 'build_user_report'; simplify control flow.",
+        "Missing docstring in function 'health_check'."
+      ]
+    }
+  },
+  "quality_score": 61.4,
+  "ai_suggestions": [
+    "Fix lint errors with highest severity first.",
+    "Address common warnings and remove unused imports.",
+    "Add concise docstrings to key functions."
+  ],
+  "generated_at": "2025-11-07T10:57:05Z"
+}
